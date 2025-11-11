@@ -85,4 +85,5 @@ class DefaultFirebaseOptions {
     storageBucket: 'inventory-app-mamadoudiallo.firebasestorage.app',
     measurementId: 'G-6YTCDJEP12',
   );
+
 }
